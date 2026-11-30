@@ -62,11 +62,3 @@ Thanks for playing. Goodbye!
 | `askYesNo` | Keeps asking until you type y or n |
 
 Read the comments in `GuessingGame.java`; they explain the trickier lines.
-
-## Your challenges (do them in order)
-1. **Easy:** Add a guess limit (e.g. 5 guesses on Easy). If you run out, show the secret number and end the round.
-2. **Easy:** Tell the player "very close!" when they're within 2 of the answer.
-3. **Medium:** Add a 4th "Custom" difficulty where the player types their own maximum.
-4. **Medium:** Track every guess in an `ArrayList<Integer>` and print them all at the end.
-5. **Stretch:** Save the best score to a file (`best-score.txt`) using `java.nio.file.Files` so it is remembered after you close the game.
-6. **Flip it:** Make the *computer* guess *your* number. (Hint: always guess the middle of the remaining range. That's called binary search!)
