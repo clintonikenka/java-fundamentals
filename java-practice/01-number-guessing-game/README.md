@@ -70,5 +70,3 @@ Read the comments in `GuessingGame.java`; they explain the trickier lines.
 4. **Medium:** Track every guess in an `ArrayList<Integer>` and print them all at the end.
 5. **Stretch:** Save the best score to a file (`best-score.txt`) using `java.nio.file.Files` so it is remembered after you close the game.
 6. **Flip it:** Make the *computer* guess *your* number. (Hint: always guess the middle of the remaining range. That's called binary search!)
-
-When you're done, move on to **Project 2: Unit Converter** in `../ROADMAP.md`.
